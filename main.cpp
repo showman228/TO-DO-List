@@ -76,10 +76,13 @@ int main() {
         switch (activeProgram) {
 
             case '0':
-                cout << "Кол-во задач " << tasks.size() << ":" << endl;
-                show_my_tasks(tasks);
-                cin >> con;
-                cin.clear();
+                while (con != 'e') {
+                    cout << "Кол-во задач " << tasks.size() << ":" << endl;
+                    show_my_tasks(tasks);
+                    cout << "Для выхода из категории, нажмите 'e'" << endl;
+                    cin >> con;
+                    cin.clear();
+                }
                 continue;
 
             case '1':
