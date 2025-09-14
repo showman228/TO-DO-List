@@ -1,6 +1,7 @@
 #include <iostream>
 #include <vector>
 #include <string>
+#include <cstdlib>
 
 using namespace std;
 
@@ -41,6 +42,8 @@ void show_my_tasks(vector<Task>& tasks);
 
 
 int main() {
+    system("clear");
+
     setlocale(LC_ALL, "Rus");
 
     char activeProgram;
@@ -56,9 +59,6 @@ int main() {
         cout << "введите s или e" << endl;
         cin >> activeProgram;
     }
-
-
-
 
     while (activeProgram != 'e') {
 
@@ -157,7 +157,7 @@ int main() {
     }
 
     cout << "Работа завершена" << endl;
-
+    system("clear");
     return 0;
 }
 
