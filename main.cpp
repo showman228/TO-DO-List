@@ -79,6 +79,7 @@ int main() {
         switch (activeProgram) {
 
             case '0':
+                system("clear");
                 while (con != 'e') {
                     cout << "Кол-во задач " << tasks.size() << ":" << endl;
                     show_my_tasks(tasks);
@@ -86,19 +87,22 @@ int main() {
                     cin >> con;
                     cin.clear();
                 }
+                system("clear");
                 continue;
 
             case '1':
+                system("clear");
                 while (con != 'e') {
                     addTask(tasks);
                     cout << "Для выхода из категории, нажмите 'e', для продолжения работы - 'c'" << endl;
                     cin >> con;
                     cin.clear();
                 }
+                system("clear");
                 continue;
 
             case '2':
-
+                system("clear");
                 while (con != 'e') {
                     if (removeTask(tasks) == 1) {
                         cout << "Задача была успешно удалена" << endl;
@@ -110,9 +114,11 @@ int main() {
                     cin >> con;
                     cin.clear();
                 }
+                system("clear");
                 continue;
 
             case '3':
+                system("clear");
                 while (con != 'e') {
                     if (changeTask(tasks) == 1) {
                         cout << "Задача была успешно изменена!" << endl;
@@ -127,10 +133,11 @@ int main() {
                     cin >> con;
                     cin.clear();
                 }
-
+                system("clear");
                 continue;
 
             case '4':
+                system("clear");
                 while (con != 'e') {
                     show_my_tasks(tasks);
                     if (mark_a_task(tasks) == 1) {
@@ -146,11 +153,13 @@ int main() {
                     cin >> con;
                     cin.clear();
                 }
+                system("clear");
                 continue;
 
             case '5':
                 cout << "Нажмите e если подтверждаете действие, s если отказываетесь: " << endl;
                 cin >> activeProgram;
+                system("clear");
                 continue;
 
         }
@@ -203,6 +212,7 @@ int removeTask(vector<Task>& tasks) {
 }
 
 int changeTask(vector<Task>& tasks) {
+    show_my_tasks(tasks);
     int indexTask;
     cout << "выберите номер задачи" << endl;
     cin >> indexTask;
